@@ -8,3 +8,4 @@ O Brechonline é uma aplicação que visa oferecer um ambiente centralizado para
 
 # Documentação:
 Levantamento de Requisitos e Análise: [Brech-V3](https://drive.google.com/file/d/1WIRof-WWuO_NWh55hEqYRE4mr_qufAD3/view?usp=sharing)
+SCRUM: [SCRUM] (https://docs.google.com/spreadsheets/d/1fVVDqpFDscNtmaIVYkJ0SQu5DdsFO0kPIlXXyy-5LiE/edit?usp=sharing)

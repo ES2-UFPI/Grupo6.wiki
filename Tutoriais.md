@@ -180,3 +180,5 @@ A animação acima ilustra como ocorre o fluxo de dados em uma aplicação na qu
 * O tratador de eventos chama o método **dispatch** com uma **action** de tipo 'deposit' e _payload_ 10
 * A **store** passa a **action** recebida, junto com o estado anterior ao **reducer**
 * O **reducer** retorna um novo estado
+
+### Exemplo

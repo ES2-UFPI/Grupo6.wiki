@@ -70,3 +70,12 @@ Para submeter o código à avaliação e à formatação de _Prettier_, usa-se o
 ```
 npx prettier --write .
 ```
+
+
+## Redux
+
+Na maioria dos casos dentro da aplicação, os estados são locais. Isso quer dizer que, por exemplo, o estado de 'exibindo uma mensagem de erro' na página de registro de um novo produto só é relevante para aquela página; nenhuma outra página ou componente da aplicação precisa ter conhecimento desse estado. Contudo, existem alguns estados que necessitam serem conhecidos por vários lugares dentro da aplicação. Esses são os estados relacionados ao usuário. Por exemplo, tanto a página de registro de um novo produto quanto a página de finalização de compra precisam saber se há um usuário logado (já que, se não houver, o usuário não terá a permissão de adicionar ou comprar produtos).
+
+Para esses casos, usa-se o _Redux_. O _Redux_ é um padrão e uma biblioteca que permite à aplicação possuir um estado global, compartilhado por todos os componentes e páginas. Além disso, o _Redux_ define regras para a criação e atualização desse estado, garantindo que ele seja gerenciado de uma forma segura.
+
+![Redux Logo](https://redux.js.org/img/redux-logo-landscape.png)

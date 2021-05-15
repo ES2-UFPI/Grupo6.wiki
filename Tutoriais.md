@@ -79,3 +79,60 @@ Na maioria dos casos dentro da aplicação, os estados são locais. Isso quer di
 Para esses casos, usa-se o _Redux_. O _Redux_ é um padrão e uma biblioteca que permite à aplicação possuir um estado global, compartilhado por todos os componentes e páginas. Além disso, o _Redux_ define regras para a criação e atualização desse estado, garantindo que ele seja gerenciado de uma forma segura.
 
 ![Redux Logo](https://redux.js.org/img/redux-logo-landscape.png)
+
+### Instalação
+
+Em vários projetos que fazem uso do _Redux_, é costumeiro instalá-lo na forma do _Redux Toolkit_, acompanhado de outros pacotes que facilitam o desenvolvimento. Contudo, como o uso do _Redux_ nesse projeto é bastante simples e focado apenas no estado de _login_ e nos dados do usuário, não se fará o uso desses pacotes extras.
+
+Primeiramente, instala-se a biblioteca _react-redux_, responsável pela integração entre o _React_ e o _Redux_ no projeto, da seguinte forma:
+
+```
+npm install react-redux
+```
+
+Feito isso, passa-se à instalação do _Redux_:
+
+```
+npm install redux
+```
+
+### Conceitos básicos
+
+Há seis conceitos principais que se deve ter em mente ao trabalhar em uma aplicação _Redux_: **actions**, **action creators**, **reducers**, **stores**, **dispatch** e **selectors**.
+
+**Actions** são objetos que representam ações e são compostos por um tipo _type_ e outros campos opcionais.
+
+```javascript
+const loginUser = {
+  type: 'LOGIN',
+  username: 'abc12',
+};
+```
+
+No exemplo acima, _loginUser_ é uma **action**.
+
+**Action creators** são funções que retornam um objeto **action**. Dessa forma, não é necessário escrever manualmente um novo objeto **action** a cada vez que se precisar de um, apenas passar os parâmetros necessários à função **action creator** e ela retornará o objeto desejado. No exemplo abaixo, a função _login_ cria uma **action** diferente baseado no nome de usuário passado a ela.
+
+```javascript
+const login = (username) => {
+  type: 'LOGIN',
+  username,
+};
+```
+
+**Reducers** são funções que retornam um novo estado baseado apenas no estado anterior e na **action** recebida. Elas não podem executar operações assíncronas e também não devem modificar o estado diretamente: as atualizações são feitas por meio de cópias do estado anterior e são essas cópias (ou simplesmente um novo objeto representando o novo estado) que serão retornadas.
+
+```javascript
+const initialState = {
+  loggedInUser: null,
+};
+
+const userReducer = (state = initialState, action) => {
+  if (action.type === 'LOGIN') {
+    return {
+      loggedInUser: action.username,
+    };
+  }
+  return state;
+};
+```

@@ -74,15 +74,15 @@ npx prettier --write .
 
 ## Redux
 
-Na maioria dos casos dentro da aplicação, os estados são locais. Isso quer dizer que, por exemplo, o estado de 'exibindo uma mensagem de erro' na página de registro de um novo produto só é relevante para aquela página; nenhuma outra página ou componente da aplicação precisa ter conhecimento desse estado. Contudo, existem alguns estados que necessitam serem conhecidos por vários lugares dentro da aplicação. Esses são os estados relacionados ao usuário. Por exemplo, tanto a página de registro de um novo produto quanto a página de finalização de compra precisam saber se há um usuário logado (já que, se não houver, o usuário não terá a permissão de adicionar ou comprar produtos).
+Na maioria dos casos dentro da aplicação, os estados são locais. Isso quer dizer que, por exemplo, o estado de 'exibindo uma mensagem de erro' na página de registro de um novo produto só é relevante para aquela página; nenhuma outra página ou componente da aplicação precisa ter conhecimento desse estado. Contudo, existem alguns estados que necessitam serem conhecidos por vários lugares dentro da aplicação. Esses são os estados relacionados ao usuário e à manipulação dos itens do carrinho. Por exemplo, tanto a página de registro de um novo produto quanto a página de finalização de compra precisam saber se há um usuário logado (já que, se não houver, o usuário não terá a permissão de adicionar ou comprar produtos).
 
 Para esses casos, usa-se o _Redux_. O _Redux_ é um padrão e uma biblioteca que permite à aplicação possuir um estado global, compartilhado por todos os componentes e páginas. Além disso, o _Redux_ define regras para a criação e atualização desse estado, garantindo que ele seja gerenciado de uma forma segura.
 
-![Redux Logo](https://redux.js.org/img/redux-logo-landscape.png)
+![Redux Diagram](https://blog.codecentric.de/files/2017/12/Bildschirmfoto-2017-12-01-um-08.53.32.png)
 
 ### Instalação
 
-Em vários projetos que fazem uso do _Redux_, é costumeiro instalá-lo na forma do _Redux Toolkit_, acompanhado de outros pacotes que facilitam o desenvolvimento. Contudo, como o uso do _Redux_ nesse projeto é bastante simples e focado apenas no estado de _login_ e nos dados do usuário, não se fará o uso desses pacotes extras.
+Em vários projetos que fazem uso do _Redux_, é costumeiro instalá-lo na forma do _Redux Toolkit_, acompanhado de outros pacotes que facilitam o desenvolvimento. Contudo, como o uso do _Redux_ nesse projeto é bastante simples e focado apenas no estado de _login_, nos dados do usuário e no carrinho, não se fará o uso desses pacotes extras.
 
 Primeiramente, instala-se a biblioteca _react-redux_, responsável pela integração entre o _React_ e o _Redux_ no projeto, da seguinte forma:
 
@@ -96,7 +96,7 @@ Feito isso, passa-se à instalação do _Redux_:
 npm install redux
 ```
 
-### Conceitos básicos
+### Conceitos Básicos
 
 Há seis conceitos principais que se deve ter em mente ao trabalhar em uma aplicação _Redux_: **actions**, **action creators**, **reducers**, **stores**, **dispatch** e **selectors**.
 
@@ -136,3 +136,47 @@ const userReducer = (state = initialState, action) => {
   return state;
 };
 ```
+
+O código acima cria um estado inicial, representado pela constante _initialState_, no qual o campo _loggedInUser_ é null, ou seja, não há nenhum usuário logado. O **reducer** _userReducer_ recebe como parâmetros _state_, que será igual ao estado inicial caso o chamador não passar nenhum argumento, e _action_, o objeto **action** representando a ação a ser executada. Se a ação tiver como _type_ 'LOGIN', então o **reducer** retornará um novo estado com o nome de usuário do objeto **action**. Caso contrário, o **reducer** apenas retornará o estado anterior.
+
+**Stores** são os objetos nos quais fica guardado o estado global da aplicação. Elas possuem um método _getState_ que retorna o estado atual, conforme exemplificado no código abaixo.
+
+```javascript
+const store = createStore(reducer.userReducer);
+console.log(store.getState());
+// { loggedInUser: null }
+```
+
+Para atualizar o estado da aplicação, usa-se o método **dispatch**. Esse método pertence à **store** e recebe um objeto **action** que será passado ao **reducer** da **store**.
+
+```javascript
+store.dispatch(login('abc12')); // Usando o action creator definido acima para criar um objeto action de tipo 'LOGIN' com o nome de usuário 'abc12'
+console.log(store.getState());
+// { loggedInUser: 'abc12' }
+```
+
+Para extrair uma parte específica do estado da aplicação, usam-se as funções **selectors**. Elas recebem o estado e retornam apenas os campos de que se precisa.
+
+```javascript
+const selectUserName = useSelector((state) => state.loggedInUser); // useSelector é um hook de react-redux
+console.log(selectUserName(store.getState()));
+// 'abc12'
+```
+
+### Fluxo de Dados
+
+A maneira como os dados fluem no _Redux_ é bastante similar ao fluxo de dados dentro dos componentes _React_: a interface da aplicação reflete o estado corrente e, quando o usuário dispara algum evento, o estado é atualizado conformemente e a interface muda de acordo com as alterações sofridas pelo estado. A diferença maior está no fato de que isso se dá de forma global no caso do _Redux_, compreendendo toda a aplicação.
+
+Inicialmente, uma **store** é criada usando um **reducer** raiz. O estado inicial será o resultado da chamada do **reducer** pela **store**. A interface, nas partes da aplicação em que o estado global for utilizado, é renderizada, então, de acordo com o estado inicial.
+
+Quando o usuário dispara um evento que pode influenciar o estado global, a aplicação usa o método **dispatch** (e geralmente um **action creator** para a geração da **action** apropriada) para despachar uma ação à **store**. A **store**, então, executa o **reducer** novamente com o estado anterior e a **action** recebida pelo **dispatch**, atualizando o estado de acordo com o retorno do **reducer**. As partes da interface que estão observando mudanças no estado global serão, a seguir, notificadas da mudança de estado pela **store** e serão atualizadas de acordo com o novo estado.
+
+![Example](https://redux.js.org/assets/images/ReduxDataFlowDiagram-49fa8c3968371d9ef6f2a1486bd40a26.gif)
+
+A animação acima ilustra como ocorre o fluxo de dados em uma aplicação na qual os usuários podem depositar ou sacar de um saldo global. A sequência ocorre da seguinte forma:
+
+* A interface reflete o estado inicial de saldo $0
+* O usuário clica em um botão para realizar um depósito de $10
+* O tratador de eventos chama o método **dispatch** com uma **action** de tipo 'deposit' e _payload_ 10
+* A **store** passa a **action** recebida, junto com o estado anterior ao **reducer**
+* O **reducer** retorna um novo estado

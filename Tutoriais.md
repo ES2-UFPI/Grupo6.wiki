@@ -77,6 +77,174 @@ Para submeter o código à avaliação e à formatação de _Prettier_, usa-se o
 npx prettier --write .
 ```
 
+##React
+O React é uma biblioteca de código aberto para interfaces gráficas (GUI) que tem como foco tornar a experiência do usuário com a interface mais eficiente. Também conhecido como React JS, o componente do React é fácil de escrever porque ele usa JSX, uma extensão de sintaxe opcional para JavaScript. Ela permite que você combine HTML com JavaScript.
+
+```javascript
+function Component(props){
+    return(
+        <div>
+            <h1>
+                <p>{props.parametro_1}</p>
+            </h1>
+            <h2>
+                <p>{props.parametro_2}</p>
+            </h2>
+            <div>
+                <button>Botão</button>
+            </div>
+        </div>
+    )
+}
+```
+
+A função acima é um componente, componentes são o que baseiam o React, e o que se encontra em return é o JSX. Em React os componentes são chamados por alguma entidade que será responsável por renderizar seu conteúdo.
+
+```javascript
+ReactDOM.render(
+    <Component parametro_1='0' parametro_2='1' />,
+    document.getElementById('root')
+)
+```
+
+Isso pode ser visto nos arquivos gerados na criação da aplicação React.
+
+![react-app](https://imgur.com/aVhpqbj)
+
+Para visualizar o que está sendo feito é preciso usar o seguinte comando:
+
+```
+npm start
+```
+
+![react-run](https://imgur.com/UxFFLhX)
+
+De início é isso que é gerado para ser visto, por padrão na porta 3000.
+
+Conceitos importantes para se conhecer: hooks e props.
+Os Hooks nos ajudam a organizar a lógica que será usada em um componente. Podemos até criar nossos próprios Hooks para reutilizar a lógica em vários componentes.
+Os dois principais Hooks são: useState e useEffect.
+O useState nos permite criar estados em um componente criado a partir de uma função. O useState() cria uma variável que controlará o estado do componente.
+
+```javascript
+function Contador (){
+    const [count, setCount] = useState(0);
+
+    return (
+        <div>
+            <p>{nome}</p>
+            <button onClick={() => setCount(count+1)} >CLICK</button>
+        </div>
+    )
+}
+```
+
+Para este Hook nós passamos o valor inicial do estado, em nosso exemplo, 0. Como retorno temos a variável com o valor do estado, que demos o nome de count, e uma função que serve unicamente para atualizar o valor desta variável, que demos o nome de setCount.
+Veja que no clique do botão apenas chamamos esta função setCount(), passando o novo valor.
+Por estar tudo declarado dentro da própria função, não temos mais a necessidade de utilizar o this, que pode ser complicado de ser compreendido no JavaScript para iniciantes, causando erros no código.
+
+O useEffect é um Hook que serve para lidar com os efeitos.
+
+```javascript
+function Busca (){
+    const [produto, setProduto] = useState('Leite');
+
+    useEffect(() => {
+        Produtos.buscar(produto);
+    })
+
+    return (
+        <div>
+            <p>{produto}</p>
+            <button onClick={() => setProduto('Chocolate')} >CLICK</button>
+        </div>
+    )
+}
+```
+
+O useEffect() recebe como primeiro parâmetro uma função que será executada assim que o componente renderizar.
+Dessa maneira como está escrito, a função passada ao useEffect() será executada sempre que o componente for atualizado.
+É possível definir facilmente quando que esta função será executada novamente. Basta passar como segundo parâmetro ao useEffect() um Array com as variáveis que controlarão esse Hook.
+
+```javascript
+useEffect(() => {
+    Produtos.buscar(produto);
+}, [produto])
+```
+
+Dessa maneira a função é executada apenas quando a variável produto for alterada.
+
+```javascript
+useEffect(() => {
+    Produtos.buscar(produto);
+}, [])
+```
+
+E para que a função seja executada apenas uma vez, que é quando o componente é inserido na tela, basta passar um Array vazio.
+
+As props são como argumentos de funções, e podem ser enviadas para os componentes como atributos.
+
+```javascript
+function Hi(props){
+    return(
+        <div>
+            <p>Bom dia, {props.subject}.</p>
+        </div>
+    )
+}
+```
+
+```javascript
+ReactDOM.render(
+    <Hi subject='pessoal' />,
+    document.getElementById('root')
+)
+```
+
+O resultado disso seria:
+```
+Bom dia, pessoal.
+```
+
+##Jest
+
+Jest é uma biblioteca de JavaScript para criar, executar e estruturar testes.
+Jest é um dos executores de teste mais populares atualmente e a escolha padrão para projetos React.
+
+Como criar testes?
+Para isso é bom pensar nos testes como partes do código que verificam se uma determinada função produz o resultado esperado.
+Esta é a aparência de um fluxo de teste típico:
+•	import da função a ser testada
+•	dar uma entrada para a função
+•	definir o que esperar como saída
+•	verificar se a função produz a saída esperada
+
+Um exemplo de teste:
+
+```javascript
+function soma(a, b){
+    return(a+b)
+}
+
+describe('Casos de teste', ()=>{
+    test(('primeiro teste', ()=>{
+        expect(soma(1, 2)).toBe(3)
+    }))
+})
+```
+
+Para executar o teste, usar o seguinte comando:
+
+```
+npm test
+```
+
+Resultado:
+
+![result-test](https://imgur.com/vFifvbz)
+
+O Jest a princípio era usado apenas para testes em aplicações React, mas com o tempo foi se tornando a principal ferramenta para plataformas JavaScript, uma vez que torna os testes mais flexíveis e simples.
+
 ## Firebase
 O Firebase é um conjunto de serviços do Google que funciona principalmente como um serviço backend completo e pronto para uso, feito para aplicações mobile e web. Nesse serviço é possível realizar autenticação, armazenamento e leitura de dados com o Firestore, e também o uso de machine learning. No caso da nossa aplicação o foco será na parte de autenticação e no Firebase.
 Após realizar a criação de um projeto no Firebase, é preciso baixar todas as ferramentas necessárias para poder utilizá-lo em sua aplicação. No Windows Power Shell é necessário executar a seguinte linha de comando:

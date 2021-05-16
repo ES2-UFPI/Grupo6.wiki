@@ -182,3 +182,5 @@ A animação acima ilustra como ocorre o fluxo de dados em uma aplicação na qu
 * O **reducer** retorna um novo estado
 
 ### Exemplo
+
+Vídeo: https://drive.google.com/file/d/1b2MUYIDjuk1HT7F4dcl37fjk8Kb0JvbM/view?usp=sharing

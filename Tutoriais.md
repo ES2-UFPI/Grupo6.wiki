@@ -77,7 +77,8 @@ Para submeter o código à avaliação e à formatação de _Prettier_, usa-se o
 npx prettier --write .
 ```
 
-##React
+## React
+
 O React é uma biblioteca de código aberto para interfaces gráficas (GUI) que tem como foco tornar a experiência do usuário com a interface mais eficiente. Também conhecido como React JS, o componente do React é fácil de escrever porque ele usa JSX, uma extensão de sintaxe opcional para JavaScript. Ela permite que você combine HTML com JavaScript.
 
 ```javascript
@@ -109,7 +110,7 @@ ReactDOM.render(
 
 Isso pode ser visto nos arquivos gerados na criação da aplicação React.
 
-![react-app](https://imgur.com/aVhpqbj)
+![react-app](https://i.imgur.com/aVhpqbj.png)
 
 Para visualizar o que está sendo feito é preciso usar o seguinte comando:
 
@@ -117,7 +118,7 @@ Para visualizar o que está sendo feito é preciso usar o seguinte comando:
 npm start
 ```
 
-![react-run](https://imgur.com/UxFFLhX)
+![react-run](https://i.imgur.com/UxFFLhX.jpg)
 
 De início é isso que é gerado para ser visto, por padrão na porta 3000.
 
@@ -206,7 +207,10 @@ O resultado disso seria:
 Bom dia, pessoal.
 ```
 
-##Jest
+Tutorial em vídeo: https://youtu.be/BojafEY9DtE
+[TutorialReact](https://youtu.be/BojafEY9DtE)
+
+## Jest
 
 Jest é uma biblioteca de JavaScript para criar, executar e estruturar testes.
 Jest é um dos executores de teste mais populares atualmente e a escolha padrão para projetos React.
@@ -241,9 +245,12 @@ npm test
 
 Resultado:
 
-![result-test](https://imgur.com/vFifvbz)
+![result-test](https://i.imgur.com/vFifvbz.png)
 
 O Jest a princípio era usado apenas para testes em aplicações React, mas com o tempo foi se tornando a principal ferramenta para plataformas JavaScript, uma vez que torna os testes mais flexíveis e simples.
+
+Tutorial em vídeo: https://youtu.be/LrFMb31hY4o
+[TutorialJest](https://youtu.be/LrFMb31hY4o)
 
 ## Firebase
 O Firebase é um conjunto de serviços do Google que funciona principalmente como um serviço backend completo e pronto para uso, feito para aplicações mobile e web. Nesse serviço é possível realizar autenticação, armazenamento e leitura de dados com o Firestore, e também o uso de machine learning. No caso da nossa aplicação o foco será na parte de autenticação e no Firebase.

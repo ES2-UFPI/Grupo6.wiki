@@ -207,8 +207,7 @@ O resultado disso seria:
 Bom dia, pessoal.
 ```
 
-Tutorial em vídeo: https://youtu.be/BojafEY9DtE
-[TutorialReact](https://youtu.be/BojafEY9DtE)
+Tutorial em vídeo: [Tutorial React](https://youtu.be/BojafEY9DtE)
 
 ## Jest
 
@@ -249,8 +248,7 @@ Resultado:
 
 O Jest a princípio era usado apenas para testes em aplicações React, mas com o tempo foi se tornando a principal ferramenta para plataformas JavaScript, uma vez que torna os testes mais flexíveis e simples.
 
-Tutorial em vídeo: https://youtu.be/LrFMb31hY4o
-[TutorialJest](https://youtu.be/LrFMb31hY4o)
+Tutorial em vídeo: [Tutorial Jest](https://youtu.be/LrFMb31hY4o)
 
 ## Firebase
 O Firebase é um conjunto de serviços do Google que funciona principalmente como um serviço backend completo e pronto para uso, feito para aplicações mobile e web. Nesse serviço é possível realizar autenticação, armazenamento e leitura de dados com o Firestore, e também o uso de machine learning. No caso da nossa aplicação o foco será na parte de autenticação e no Firebase.

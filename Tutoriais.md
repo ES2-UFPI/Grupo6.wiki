@@ -77,6 +77,107 @@ Para submeter o código à avaliação e à formatação de _Prettier_, usa-se o
 npx prettier --write .
 ```
 
+## Firebase
+O Firebase é um conjunto de serviços do Google que funciona principalmente como um serviço backend completo e pronto para uso, feito para aplicações mobile e web. Nesse serviço é possível realizar autenticação, armazenamento e leitura de dados com o Firestore, e também o uso de machine learning. No caso da nossa aplicação o foco será na parte de autenticação e no Firebase.
+Após realizar a criação de um projeto no Firebase, é preciso baixar todas as ferramentas necessárias para poder utilizá-lo em sua aplicação. No Windows Power Shell é necessário executar a seguinte linha de comando:
+
+```
+npm install firebase -tools -g
+```
+
+Depois de ter executado esse comando e realizado o download e instalação de todas as ferramentas necessárias, iremos para o Visual Studio Code, escolhemos uma pasta vazia e realizaremos o download de todos os arquivos base para iniciar o projeto. Para isso é necessário digitar no prompt de comando:
+
+```
+firebase init hosting
+```
+
+Após confirmar todas as opções fornecidas e todos os arquivos essenciais baixados, criaremos um arquivo JavaScript na pasta public. Após isso executaremos o seguinte comando para poder exibir a página html em uma porta local no navegador:
+
+
+```
+firebase serve
+```
+
+Agora iremos implementar o serviço de autenticação do firebase, para isso colocaremos um botão no nosso index.html com referência a autenticação:
+
+```html
+<button onclick="googleLogin()">
+                  Login com o Google
+            </button>
+```
+
+E no arquivo javascript ficaria assim a função de execução da autenticação:
+
+```javascript
+function googleLogin() {
+            const provider = new firebase.auth.GoogleAuthProvider();
+firebase.auth().signInWithPopup(provider)
+.then(result => {
+            const user = result.user;
+           document.write(`Seja bem-vindo${user.displayName} !`);
+            console.log(user)
+        })
+            .catch(console.log)
+    
+   }:
+
+```
+
+Com esta função é possível agora realizar logins com autenticação nesta aplicação.
+Agora para o Firestore, é necessário criar sua coleção e documentos como demonstrado abaixo:
+
+![Firestore](https://i.imgur.com/NSwH1tS.jpg)
+
+Podemos ir para o código do JavaScript adicionar a seguinte função para podermos ler esses dados do Firestore e podemos exibi-los no nosso site:
+
+```javascript
+const db = firebase.firestore();
+constmyProduct=db.collection('Produtos').doc('firstProduct');
+
+    myProduct.get()
+        .then(doc => {
+            const data = doc.data();
+            document.write( data.title + `<br>`)
+            document.write( data.value + `<br>`)
+            document.write( data.description + `<br>`)
+    })
+```
+
+E para podermos alterar o valor destes dados no Firebase podemos adicionar as seguintes linhas de código no index.html e no arquivo JavaScript:
+
+```html
+<body>
+<h1 id = "title"></h1>
+<input onchange="updatePost(event)">
+<script src = "app.js"> </script>
+</body>
+```
+
+```javascript
+document.addEventListener("DOMContentLoaded", event => {
+
+    const app = firebase.app();
+
+    const db = firebase.firestore();
+
+    const myProduct = db.collection('products').doc('firstProduct');
+
+    myProduct.onSnapshot(doc => {
+
+        const data = doc.data();
+        document.querySelector('#title').innerHTML = data.title
+    })
+});
+
+function updatePost(e) {
+    const db = firebase.firestore();
+    const myProduct = db.collection('products').doc('firstProduct');
+    myProduct.update({ title: e.target.value })
+}
+```
+Com isso é possível realizar o básico utilizando o Firebase. Aqui está um vídeo explicando todo esse processo com mais detalhes e informações:
+
+Vídeo Exemplo - https://www.youtube.com/watch?v=K6jxecQ5EVY
 
 ## Redux
 

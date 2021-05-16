@@ -57,6 +57,12 @@ O _create-react-app_ será instalado localmente e um diretório novo para a apli
 npm start
 ```
 
+Além disso, para lidar com múltiplas páginas, que é o caso do Brechonline, é necessário instalar a biblioteca _react-router-dom_:
+
+```
+npm install react-router-dom
+```
+
 Se se estiver utilizando uma versão baixada deste repositório para realizar testes ou contribuir, a criação de uma nova aplicação com _create-react-app_ evidentemente não se aplica. Nesse caso, basta usar o comando `npm install` para instalar as dependências especificadas em _package-lock.json_.
 
 Por fim, a aplicação faz uso da biblioteca _Prettier_ para padronizar e automatizar a estilização do código. Qualquer contribuição ao código do repositório deve ser feita apenas após ser submetida à avaliação de _Prettier_. A biblioteca pode ser instalada com o comando:

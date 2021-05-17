@@ -24,14 +24,14 @@
 
 | Casos de Uso | Tarefa | Issues | Pontos | Responsáveis | Finalizada |
 | ----------- | ------ | ------ | ------ | ------------ | ---------- |
-| Cadastrar Produto | Implementar camada de dados do produto | | 1 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar as regras lógicas relacionadas ao cadastro de produto | | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar a página de cadastro de produtos | | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar camada de dados do usuário | | 1 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar as regras lógicas relacionadas aos usuários | | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Buscar Produto | Implementar busca por nome | | 7 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Buscar Produto | Implementar filtragem por categorias | | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Buscar Produto | Implementar filtragem por preço | | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Adicionar Item ao Carrinho | Criar página do produto com funcionalidade de adicionar ao carrinho | | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Adicionar Item ao Carrinho | Criar página do carrinho com funcionalidade de remover itens | | 3 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Finalizar uma Compra | Criar página de finalização de compra | | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Cadastrar Produto | Implementar camada de dados do produto | [#2](https://github.com/ES2-UFPI/Grupo6/issues/2) | 1 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Cadastrar Produto | Implementar as regras lógicas relacionadas ao cadastro de produto | [#3](https://github.com/ES2-UFPI/Grupo6/issues/3) | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Cadastrar Produto | Implementar a página de cadastro de produtos | [#4](https://github.com/ES2-UFPI/Grupo6/issues/4) | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Cadastrar Produto | Implementar camada de dados do usuário | [#5](https://github.com/ES2-UFPI/Grupo6/issues/5) | 1 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Cadastrar Produto | Implementar as regras lógicas relacionadas aos usuários | [#6](https://github.com/ES2-UFPI/Grupo6/issues/6) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Buscar Produto | Implementar busca por nome | [#7](https://github.com/ES2-UFPI/Grupo6/issues/7) | 7 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Buscar Produto | Implementar filtragem por categorias | [#8](https://github.com/ES2-UFPI/Grupo6/issues/8) | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Buscar Produto | Implementar filtragem por preço | [#9](https://github.com/ES2-UFPI/Grupo6/issues/9) | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Adicionar Item ao Carrinho | Criar página do produto com funcionalidade de adicionar ao carrinho | [#10](https://github.com/ES2-UFPI/Grupo6/issues/10) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Adicionar Item ao Carrinho | Criar página do carrinho com funcionalidade de remover itens | [#11](https://github.com/ES2-UFPI/Grupo6/issues/11) | 3 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Finalizar uma Compra | Criar página de finalização de compra | [#12](https://github.com/ES2-UFPI/Grupo6/issues/12) | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |

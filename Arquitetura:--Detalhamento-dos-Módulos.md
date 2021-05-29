@@ -34,7 +34,7 @@ Além disso, um padrão que é utilizado em praticamente todos os componentes da
 
 ### Diagrama Geral
 
-![Diagrama Completo](https://i.imgur.com/rYDy5dr.png)
+![Diagrama Completo](https://i.imgur.com/VIWL9YD.png)
 
 Conforme explicado na página da Visão Geral, a aplicação é dividida em três camadas principais: Camada de Visualização, Camada da Lógica e Camada de Dados. No diagrama acima a Camada da Lógica encontra-se na parte direita, envolta por uma elipse amarela, enquanto que a Camada de Dados é representada pela classe de cor laranja, Firebase.js, no centro e na parte esquerda se encontra a Camada de Visualização.
 
@@ -46,7 +46,7 @@ A camada de Lógica é composta de cinco unidades: UserLogic, ProductLogic, Tran
 
 ### Diagrama da Camada de Dados e do *reducer*
 
-![Diagrama da Camada de Dados e do reducer](https://i.imgur.com/JqlRUz8.png)
+![Diagrama da Camada de Dados e do reducer](https://i.imgur.com/kSVfqvk.png)
 
 O reducer é um objeto JavaScript à parte, também gerado por uma *factory function*, que se encarrega da persistência de um estado global para a aplicação. Para esse caso, ele é responsável por atualizar as informações do usuário mantidas no estado sempre que o usuário for logado ou sair da aplicação.
 

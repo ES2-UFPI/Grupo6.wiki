@@ -51,3 +51,17 @@
 | [Bruno](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 1.0 |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | Executou com êxito as atividades propostas. | 1.0 |
 | [Uriel](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 1.0 |
+
+
+## Sprint Review
+
+### Planejado
+
+* Cadastro de Produto: Área onde o usuário poderá cadastrar o seu produto e adicionar uma descrição sobre o mesmo.
+* Busca: Seleção de categorias, pesquisa por nome e filtragem de preço.
+* Carrinho: Listagem dos produtos selecionados pelo usuário.
+* Finalizar Compra: Área onde o usuário irá confirmar todos os itens selecionados no carrinho, e realizar a compra dos mesmos.
+
+### Implementado
+
+Todas as tarefas definidas para essa iteração foram implementadas com sucesso.

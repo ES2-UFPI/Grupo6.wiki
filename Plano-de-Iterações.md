@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Ator |
 | ---- | ------ | --------- | ---- |
 | 15/05/2021 | 0.1 | Sprint 1: Planejamento | Helder Sérvio |
+| 31/05/2021 | 0.2 | Sprint 1: Avaliação de Desempenho | Helder Sérvio |
 
 
 ## 1ª Iteração
@@ -19,19 +20,67 @@
 
 ### Papéis
 
+| Papel | Nome |
+| ---- | ------ |
+| Desenvolvedor e Avaliador | [Bruno](https://github.com/bruno743) |
+| Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
+| Desenvolvedor e Avaliador | [Uriel](https://github.com/Mori-Uri) |
+
 
 ### História Planejada do Sprint
 
 | Casos de Uso | Tarefa | Issues | Pontos | Responsáveis | Finalizada |
 | ----------- | ------ | ------ | ------ | ------------ | ---------- |
-| Cadastrar Produto | Implementar camada de dados do produto | [#2](https://github.com/ES2-UFPI/Grupo6/issues/2) | 1 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar as regras lógicas relacionadas ao cadastro de produto | [#3](https://github.com/ES2-UFPI/Grupo6/issues/3) | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar a página de cadastro de produtos | [#4](https://github.com/ES2-UFPI/Grupo6/issues/4) | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar camada de dados do usuário | [#5](https://github.com/ES2-UFPI/Grupo6/issues/5) | 1 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Cadastrar Produto | Implementar as regras lógicas relacionadas aos usuários | [#6](https://github.com/ES2-UFPI/Grupo6/issues/6) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Buscar Produto | Implementar busca por nome | [#7](https://github.com/ES2-UFPI/Grupo6/issues/7) | 7 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Buscar Produto | Implementar filtragem por categorias | [#8](https://github.com/ES2-UFPI/Grupo6/issues/8) | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Buscar Produto | Implementar filtragem por preço | [#9](https://github.com/ES2-UFPI/Grupo6/issues/9) | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Adicionar Item ao Carrinho | Criar página do produto com funcionalidade de adicionar ao carrinho | [#10](https://github.com/ES2-UFPI/Grupo6/issues/10) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Adicionar Item ao Carrinho | Criar página do carrinho com funcionalidade de remover itens | [#11](https://github.com/ES2-UFPI/Grupo6/issues/11) | 3 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Finalizar uma Compra | Criar página de finalização de compra | [#12](https://github.com/ES2-UFPI/Grupo6/issues/12) | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Cadastrar Produto | Implementar camada de dados do produto | [#2](https://github.com/ES2-UFPI/Grupo6/issues/2) | 1 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+| Cadastrar Produto | Implementar as regras lógicas relacionadas ao cadastro de produto | [#3](https://github.com/ES2-UFPI/Grupo6/issues/3) | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
+| Cadastrar Produto | Implementar a página de cadastro de produtos | [#4](https://github.com/ES2-UFPI/Grupo6/issues/4) | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+| Cadastrar Produto | Implementar camada de dados do usuário | [#5](https://github.com/ES2-UFPI/Grupo6/issues/5) | 1 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
+| Cadastrar Produto | Implementar as regras lógicas relacionadas aos usuários | [#6](https://github.com/ES2-UFPI/Grupo6/issues/6) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
+| Buscar Produto | Implementar busca por nome | [#7](https://github.com/ES2-UFPI/Grupo6/issues/7) | 7 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+| Buscar Produto | Implementar filtragem por categorias | [#8](https://github.com/ES2-UFPI/Grupo6/issues/8) | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
+| Buscar Produto | Implementar filtragem por preço | [#9](https://github.com/ES2-UFPI/Grupo6/issues/9) | 5 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
+| Adicionar Item ao Carrinho | Criar página do produto com funcionalidade de adicionar ao carrinho | [#10](https://github.com/ES2-UFPI/Grupo6/issues/10) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
+| Adicionar Item ao Carrinho | Criar página do carrinho com funcionalidade de remover itens | [#11](https://github.com/ES2-UFPI/Grupo6/issues/11) | 3 | [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
+| Finalizar uma Compra | Criar página de finalização de compra | [#12](https://github.com/ES2-UFPI/Grupo6/issues/12) | 4 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+
+
+## Avaliação do Desempenho
+
+| Membro | Desempenho | Avaliação |
+| ---- | ------ | ------ |
+| [Bruno](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 1.0 |
+| [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | Executou com êxito as atividades propostas. | 1.0 |
+| [Uriel](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 1.0 |
+
+
+## Sprint Review
+
+### Planejado
+
+* Cadastro de Produto: Área onde o usuário poderá cadastrar o seu produto e adicionar uma descrição sobre o mesmo.
+* Busca: Seleção de categorias, pesquisa por nome e filtragem de preço.
+* Carrinho: Listagem dos produtos selecionados pelo usuário.
+* Finalizar Compra: Área onde o usuário irá confirmar todos os itens selecionados no carrinho, e realizar a compra dos mesmos.
+
+### Implementado
+
+Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
+
+
+## Sprint Retrospective
+
+### Problemas
+
+* A ordem usada de desenvolver primeiro as camadas de Dados e Lógica e depois a Visualização foi bastante ineficiente e gerou confusão;
+* Alguns erros ainda não estão sendo tratados;
+* A estilização da aplicação ainda está bem primitiva;
+* Houve uma discrepância entre o que se foi planejado no Detalhamento dos Módulos e a forma como estes foram realmente implementados;
+* O uso de queries para filtros e pesquisa, apesar de ser o ideal, ainda não foi aplicado.
+
+### Ações
+
+* Começar a trabalhar sempre a partir da Visualização;
+* Tratar os erros remanescentes em suas respectivas páginas;
+* Melhorar a estilização das páginas já feitas;
+* Atualizar a estrutura do projeto ou do Diagrama dos Módulos;
+* Introduzir queries para a filtragem e busca.

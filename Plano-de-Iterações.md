@@ -65,22 +65,3 @@
 ### Implementado
 
 Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
-
-
-## Sprint Retrospective
-
-### Problemas
-
-* A ordem usada de desenvolver primeiro as camadas de Dados e Lógica e depois a Visualização foi bastante ineficiente e gerou confusão;
-* Alguns erros ainda não estão sendo tratados;
-* A estilização da aplicação ainda está bem primitiva;
-* Houve uma discrepância entre o que se foi planejado no Detalhamento dos Módulos e a forma como estes foram realmente implementados;
-* O uso de queries para filtros e pesquisa, apesar de ser o ideal, ainda não foi aplicado.
-
-### Ações
-
-* Começar a trabalhar sempre a partir da Visualização;
-* Tratar os erros remanescentes em suas respectivas páginas;
-* Melhorar a estilização das páginas já feitas;
-* Atualizar a estrutura do projeto ou do Diagrama dos Módulos;
-* Introduzir queries para a filtragem e busca.

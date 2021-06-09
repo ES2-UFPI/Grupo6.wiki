@@ -4,6 +4,7 @@
 | ---- | ------ | --------- | ---- |
 | 15/05/2021 | 0.1 | Sprint 1: Planejamento | Helder Sérvio |
 | 31/05/2021 | 0.2 | Sprint 1: Avaliação de Desempenho | Helder Sérvio |
+| 08/06/2021 | 0.2 | Sprint 2: Planejamento | Bruno Felipe |
 
 
 ## 1ª Iteração
@@ -84,3 +85,38 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 * Melhorar a estilização das páginas já feitas;
 * Atualizar a estrutura do projeto ou do Diagrama dos Módulos;
 * Introduzir queries para a filtragem e busca.
+
+
+
+## 2ª Iteração
+
+### Informações do Sprint
+
+| Descrição | Valor |
+| ---- | ------ |
+| Data de Início | 14/06/2021 |
+| Data de Término | 28/06/2021 |
+| Total de Pontos |  |
+| Duração | 14 dias |
+| Líder | [Bruno Felipe](https://github.com/bruno743) |
+
+### Papéis
+
+| Papel | Nome |
+| ---- | ------ |
+| Desenvolvedor e Avaliador | [Bruno](https://github.com/bruno743) |
+| Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
+| Desenvolvedor e Avaliador | [Uriel](https://github.com/Mori-Uri) |
+
+
+### História Planejada do Sprint
+
+| Casos de Uso | Tarefa | Issues | Pontos | Responsáveis | Finalizada |
+| ----------- | ------ | ------ | ------ | ------------ | ---------- |
+| Avaliações | Criar interface de Avaliação | [#2](https://github.com/ES2-UFPI/Grupo6/issues/2) | 3 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Mensagens Privadas | Implementar as regras lógicas relacionadas as mensagens | [#3](https://github.com/ES2-UFPI/Grupo6/issues/3) | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Mensagens Privadas | Implementar a parte de interface das mensagens  | [#4](https://github.com/ES2-UFPI/Grupo6/issues/4) | 6 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Notificações | Implementar a parte de interface de notificações | [#5](https://github.com/ES2-UFPI/Grupo6/issues/5) | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Notificações | Implementar as regras lógicas do sistema de notificações | [#6](https://github.com/ES2-UFPI/Grupo6/issues/6) | 7 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Histórico de Transações | Implementar as regras lógicas de transações | [#7](https://github.com/ES2-UFPI/Grupo6/issues/7) | 1 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Histórico de Transações | Implementar página de histórico de transações | [#8](https://github.com/ES2-UFPI/Grupo6/issues/8) | 4 | [Uriel](https://github.com/Mori-Uri) e [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |

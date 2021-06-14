@@ -96,7 +96,7 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 | ---- | ------ |
 | Data de Início | 14/06/2021 |
 | Data de Término | 28/06/2021 |
-| Total de Pontos | 7 pontos |
+| Total de Pontos | 27 pontos |
 | Duração | 14 dias |
 | Líder | [Bruno Felipe](https://github.com/bruno743) |
 

@@ -1,4 +1,4 @@
-# Brechonline
+# ![Brechonline](https://i.imgur.com/51wKZNh.png)
 O Brechonline é uma aplicação que visa oferecer um ambiente centralizado para que os seus usuários realizem vendas, compras e trocas onlines de uma forma simples, fácil e segura.
 
 # Equipe:

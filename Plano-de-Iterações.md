@@ -142,3 +142,12 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 ### Implementado
 
 Somente a parte de notificação não foi implementada completamente nesta sprint, pois será necessário utilizar de alguns recursos ainda não foram adicionados na aplicação durante o desenvolvimento anterior.
+
+
+## Testes
+
+| Membro | Issue | Commit |
+| ---- | ------ | ------ |
+| [Bruno](https://github.com/bruno743) |  |  |
+| [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | [#68](https://github.com/ES2-UFPI/Grupo6/issues/60) | [356661c50a71cd50d69e455b6083aa668b93ca26](https://github.com/ES2-UFPI/Grupo6/commit/356661c50a71cd50d69e455b6083aa668b93ca26) |
+| [Uriel](https://github.com/Mori-Uri) |  |  |

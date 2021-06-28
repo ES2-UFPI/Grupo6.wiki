@@ -120,3 +120,25 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 | Notificações | Implementar as regras lógicas do sistema de notificações | [#58](https://github.com/ES2-UFPI/Grupo6/issues/58) | 7 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
 | Visualizar histórico de transações | Implementar as regras lógicas e a camada de dados das transações | [#59](https://github.com/ES2-UFPI/Grupo6/issues/59) | 1 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
 | Visualizar histórico de transações | Implementar página de histórico de transações | [#60](https://github.com/ES2-UFPI/Grupo6/issues/60) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+
+## Avaliação do Desempenho
+
+| Membro | Desempenho | Avaliação |
+| ---- | ------ | ------ |
+| [Bruno](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 0.9 |
+| [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | Executou com êxito as atividades propostas. | 1.2 |
+| [Uriel](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 0.9 |
+
+
+## Sprint Review
+
+### Planejado
+
+* Mensagens: Implementar área onde os usuários podem se comunicar entre si em relação a uma compra.
+* Notificação: Criação da página e do sistema de notificações do site que alertará o usuário sobre qualquer novidade, alerta ou mensagens.
+* Avaliação: Sistema onde pode ser avaliado a transação ocorrida com um usuário.
+* Transação: A parte da aplicação onde tem a funcionalidade na qual um usuário poderá realizar a compra de um produto que está sendo vendido na plataforma e também onde será organizado todo o seu histórico de compras.
+
+### Implementado
+
+Somente a parte de notificação não foi implementada completamente nesta sprint, pois será necessário utilizar de alguns recursos ainda não foram adicionados na aplicação durante o desenvolvimento anterior.

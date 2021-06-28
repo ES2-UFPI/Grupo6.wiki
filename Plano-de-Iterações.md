@@ -113,13 +113,13 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 
 | Casos de Uso | Tarefa | Issues | Pontos | Responsáveis | Finalizada |
 | ----------- | ------ | ------ | ------ | ------------ | ---------- |
-| Avaliar produto | Criar interface de avaliação | [#54](https://github.com/ES2-UFPI/Grupo6/issues/54) | 3 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Enviar mensagem privada | Implementar as regras lógicas e a camada de dados relacionadas às mensagens | [#55](https://github.com/ES2-UFPI/Grupo6/issues/55) | 3 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Enviar mensagem privada | Implementar a parte de interface das mensagens  | [#56](https://github.com/ES2-UFPI/Grupo6/issues/56) | 6 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Notificações | Implementar a parte de interface de notificações | [#57](https://github.com/ES2-UFPI/Grupo6/issues/57) | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Avaliar produto | Criar interface de avaliação | [#54](https://github.com/ES2-UFPI/Grupo6/issues/54) | 3 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+| Enviar mensagem privada | Implementar as regras lógicas e a camada de dados relacionadas às mensagens | [#55](https://github.com/ES2-UFPI/Grupo6/issues/55) | 3 | [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
+| Enviar mensagem privada | Implementar a parte de interface das mensagens  | [#56](https://github.com/ES2-UFPI/Grupo6/issues/56) | 6 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+| Notificações | Implementar a parte de interface de notificações | [#57](https://github.com/ES2-UFPI/Grupo6/issues/57) | 3 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
 | Notificações | Implementar as regras lógicas do sistema de notificações | [#58](https://github.com/ES2-UFPI/Grupo6/issues/58) | 7 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Visualizar histórico de transações | Implementar as regras lógicas e a camada de dados das transações | [#59](https://github.com/ES2-UFPI/Grupo6/issues/59) | 1 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Visualizar histórico de transações | Implementar página de histórico de transações | [#60](https://github.com/ES2-UFPI/Grupo6/issues/60) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Visualizar histórico de transações | Implementar as regras lógicas e a camada de dados das transações | [#59](https://github.com/ES2-UFPI/Grupo6/issues/59) | 1 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
+| Visualizar histórico de transações | Implementar página de histórico de transações | [#60](https://github.com/ES2-UFPI/Grupo6/issues/60) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
 
 ## Avaliação do Desempenho
 

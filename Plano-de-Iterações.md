@@ -23,9 +23,9 @@
 
 | Papel | Nome |
 | ---- | ------ |
-| Desenvolvedor e Avaliador | [Bruno](https://github.com/bruno743) |
+| Desenvolvedor e Avaliador | [Bruno Felipe](https://github.com/bruno743) |
 | Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
-| Desenvolvedor e Avaliador | [Uriel](https://github.com/Mori-Uri) |
+| Desenvolvedor e Avaliador | [Uriel Pinheiro](https://github.com/Mori-Uri) |
 
 
 ### História Planejada do Sprint
@@ -49,9 +49,9 @@
 
 | Membro | Desempenho | Avaliação |
 | ---- | ------ | ------ |
-| [Bruno](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 1.0 |
+| [Bruno Felipe](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 1.0 |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | Executou com êxito as atividades propostas. | 1.0 |
-| [Uriel](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 1.0 |
+| [Uriel Pinheiro](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 1.0 |
 
 
 ## Sprint Review
@@ -104,9 +104,9 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 
 | Papel | Nome |
 | ---- | ------ |
-| Desenvolvedor e Avaliador | [Bruno](https://github.com/bruno743) |
+| Desenvolvedor e Avaliador | [Bruno Felipe](https://github.com/bruno743) |
 | Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
-| Desenvolvedor e Avaliador | [Uriel](https://github.com/Mori-Uri) |
+| Desenvolvedor e Avaliador | [Uriel Pinheiro](https://github.com/Mori-Uri) |
 
 
 ### História Planejada do Sprint
@@ -148,6 +148,34 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 
 | Membro | Issue | Commit |
 | ---- | ------ | ------ |
-| [Bruno](https://github.com/bruno743) |  |  |
+| [Bruno Felipe](https://github.com/bruno743) |  |  |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | [#68](https://github.com/ES2-UFPI/Grupo6/issues/60) | [356661c50a71cd50d69e455b6083aa668b93ca26](https://github.com/ES2-UFPI/Grupo6/commit/356661c50a71cd50d69e455b6083aa668b93ca26) |
-| [Uriel](https://github.com/Mori-Uri) |  |  |
+| [Uriel Pinheiro](https://github.com/Mori-Uri) |  |  |
+
+## 3ª Iteração
+
+### Informações do Sprint
+
+| Descrição | Valor |
+| ---- | ------ |
+| Data de Início | 05/07/2021 |
+| Data de Término | 19/07/2021 |
+| Total de Pontos | X pontos |
+| Duração | 14 dias |
+| Líder | [Uriel Pinheirp](https://github.com/Mori-Uri) |
+
+### Papéis
+
+| Papel | Nome |
+| ---- | ------ |
+| Desenvolvedor e Avaliador | [Bruno Felipe](https://github.com/bruno743) |
+| Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
+| Desenvolvedor e Avaliador | [Uriel Pinheiro](https://github.com/Mori-Uri) |
+
+
+### História Planejada do Sprint
+
+| Casos de Uso | Tarefa | Issues | Pontos | Responsáveis | Finalizada |
+| ----------- | ------ | ------ | ------ | ------------ | ---------- |
+| Nome do caso | Descrição | [#54](https://github.com/ES2-UFPI/Grupo6/issues/54) | X Pontos | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+

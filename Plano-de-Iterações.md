@@ -25,7 +25,7 @@
 | ---- | ------ |
 | Desenvolvedor e Avaliador | [Bruno Felipe](https://github.com/bruno743) |
 | Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
-| Desenvolvedor e Avaliador | [Uriel Pinheiro](https://github.com/Mori-Uri) |
+| Desenvolvedor e Avaliador | [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |
 
 
 ### História Planejada do Sprint
@@ -51,7 +51,7 @@
 | ---- | ------ | ------ |
 | [Bruno Felipe](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 1.0 |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | Executou com êxito as atividades propostas. | 1.0 |
-| [Uriel Pinheiro](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 1.0 |
+| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 1.0 |
 
 
 ## Sprint Review
@@ -106,7 +106,7 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 | ---- | ------ |
 | Desenvolvedor e Avaliador | [Bruno Felipe](https://github.com/bruno743) |
 | Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
-| Desenvolvedor e Avaliador | [Uriel Pinheiro](https://github.com/Mori-Uri) |
+| Desenvolvedor e Avaliador | [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |
 
 
 ### História Planejada do Sprint
@@ -162,7 +162,7 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | Data de Término | 19/07/2021 |
 | Total de Pontos | X pontos |
 | Duração | 14 dias |
-| Líder | [Uriel Pinheirp](https://github.com/Mori-Uri) |
+| Líder | [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |
 
 ### Papéis
 

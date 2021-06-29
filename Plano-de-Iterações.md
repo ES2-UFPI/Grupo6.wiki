@@ -152,6 +152,22 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | [#68](https://github.com/ES2-UFPI/Grupo6/issues/60) | [356661c50a71cd50d69e455b6083aa668b93ca26](https://github.com/ES2-UFPI/Grupo6/commit/356661c50a71cd50d69e455b6083aa668b93ca26) |
 | [Uriel Pinheiro](https://github.com/Mori-Uri) |  |  |
 
+
+## Sprint Retrospective
+
+### Problemas
+
+* A incapacidade de concluir uma atividade planejada;
+* A não criação de alguns testes;
+* A aplicação apresenta um erro ao ser executada a partir do github pages.
+
+### Ações
+
+* Planejar melhor atividades, atendando para as necessidades na implementação de uma nova feature;
+* Melhorar a criação de testes, visando diminuir a possibilidade de erros quando a integração for feita.
+
+
+
 ## 3ª Iteração
 
 ### Informações do Sprint

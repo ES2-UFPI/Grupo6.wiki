@@ -157,14 +157,14 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 
 ### Problemas
 
-* A incapacidade de concluir uma atividade planejada;
-* A não criação de alguns testes;
-* A aplicação apresenta um erro ao ser executada a partir do github pages.
+* A incapacidade de concluir uma atividade planejada, no caso o sistema de notificações;
+* Pouco uso de testes;
+* A aplicação não carrega as rotas corretamente no deploy.
 
 ### Ações
 
-* Planejar melhor atividades, atendando para as necessidades na implementação de uma nova feature;
-* Melhorar a criação de testes, visando diminuir a possibilidade de erros quando a integração for feita.
+* Planejar melhor atividades, atentando para as necessidades na implementação de uma nova feature;
+* Melhorar a criação de testes, visando a diminuir a possibilidade de erros quando a integração for feita.
 
 
 

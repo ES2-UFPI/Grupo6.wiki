@@ -125,9 +125,9 @@ Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 
 | Membro | Desempenho | Avaliação |
 | ---- | ------ | ------ |
-| [Bruno](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 0.9 |
+| [Bruno Felipe](https://github.com/bruno743) | Executou com êxito as atividades propostas. | 0.9 |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | Executou com êxito as atividades propostas. | 1.2 |
-| [Uriel](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 0.9 |
+| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) | Executou com êxito as atividades propostas. | 0.9 |
 
 
 ## Sprint Review
@@ -150,7 +150,7 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | ---- | ------ | ------ |
 | [Bruno Felipe](https://github.com/bruno743) |  |  |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | [#68](https://github.com/ES2-UFPI/Grupo6/issues/60) | [356661c50a71cd50d69e455b6083aa668b93ca26](https://github.com/ES2-UFPI/Grupo6/commit/356661c50a71cd50d69e455b6083aa668b93ca26) |
-| [Uriel Pinheiro](https://github.com/Mori-Uri) |  |  |
+| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |  |  |
 
 
 ## Sprint Retrospective
@@ -176,7 +176,7 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | ---- | ------ |
 | Data de Início | 05/07/2021 |
 | Data de Término | 19/07/2021 |
-| Total de Pontos | X pontos |
+| Total de Pontos | 51 pontos |
 | Duração | 14 dias |
 | Líder | [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |
 
@@ -186,12 +186,28 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | ---- | ------ |
 | Desenvolvedor e Avaliador | [Bruno Felipe](https://github.com/bruno743) |
 | Desenvolvedor e Avaliador | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) |
-| Desenvolvedor e Avaliador | [Uriel Pinheiro](https://github.com/Mori-Uri) |
+| Desenvolvedor e Avaliador | [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |
 
 
 ### História Planejada do Sprint
 
 | Casos de Uso | Tarefa | Issues | Pontos | Responsáveis | Finalizada |
 | ----------- | ------ | ------ | ------ | ------------ | ---------- |
-| Nome do caso | Descrição | [#54](https://github.com/ES2-UFPI/Grupo6/issues/54) | X Pontos | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Notificações | Implementar as regras lógicas do sistema de notificações | [#58](https://github.com/ES2-UFPI/Grupo6/issues/58) | 10 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Campo de Dúvidas | Implementar a parte de visualização do campo de dúvidas | [#88](https://github.com/ES2-UFPI/Grupo6/issues/88) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Campo de Dúvidas | Implementar a parte lógica e de dados do campo de dúvidas | [#89](https://github.com/ES2-UFPI/Grupo6/issues/89) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Cancelamento de Pedidos | Implementação da parte de visualização do cancelamento de pedido | [#90](https://github.com/ES2-UFPI/Grupo6/issues/90) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Cancelamento de Pedidos | Implementação da parte lógica do cancelamento de pedido | [#91](https://github.com/ES2-UFPI/Grupo6/issues/91) | 5 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Categorias Populares | Implementação da parte lógica das categorias populares | [#92](https://github.com/ES2-UFPI/Grupo6/issues/92) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
+| Anúncios Populares | Implementação da parte de visualização dos anúncios promocionais | [#93](https://github.com/ES2-UFPI/Grupo6/issues/93) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Anúncios Populares | Implementação da parte lógica dos anúncios promocionais | [#94](https://github.com/ES2-UFPI/Grupo6/issues/94) | 6 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
+| Cadastro de Usuário e Login | Implementação da camada de visualização do login e cadastro | [#95](https://github.com/ES2-UFPI/Grupo6/issues/95) | 6 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Cadastro de Usuário e Login | Implementação da camada lógica do login e cadastro | [#96](https://github.com/ES2-UFPI/Grupo6/issues/96) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
 
+## Testes
+
+| Membro | Issue | Commit |
+| ---- | ------ | ------ |
+| [Bruno Felipe](https://github.com/bruno743) |  |  |
+| [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | |  |
+| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |  |  |

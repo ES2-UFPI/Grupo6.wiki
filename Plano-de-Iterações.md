@@ -193,15 +193,15 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 
 | Casos de Uso | Tarefa | Issues | Pontos | Responsáveis | Finalizada |
 | ----------- | ------ | ------ | ------ | ------------ | ---------- |
-| Notificações | Implementar as regras lógicas do sistema de notificações | [#58](https://github.com/ES2-UFPI/Grupo6/issues/58) | 10 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Campo de Dúvidas | Implementar a parte de visualização do campo de dúvidas | [#88](https://github.com/ES2-UFPI/Grupo6/issues/88) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Campo de Dúvidas | Implementar a parte lógica e de dados do campo de dúvidas | [#89](https://github.com/ES2-UFPI/Grupo6/issues/89) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Cancelamento de Pedidos | Implementação da parte de visualização do cancelamento de pedido | [#90](https://github.com/ES2-UFPI/Grupo6/issues/90) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Notificações | Implementar as regras lógicas do sistema de notificações | [#58](https://github.com/ES2-UFPI/Grupo6/issues/58) | 10 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+| Campo de Dúvidas | Implementar a parte de visualização do campo de dúvidas | [#88](https://github.com/ES2-UFPI/Grupo6/issues/88) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
+| Campo de Dúvidas | Implementar a parte lógica e de dados do campo de dúvidas | [#89](https://github.com/ES2-UFPI/Grupo6/issues/89) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
+| Cancelamento de Pedidos | Implementação da parte de visualização do cancelamento de pedido | [#90](https://github.com/ES2-UFPI/Grupo6/issues/90) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
 | Cancelamento de Pedidos | Implementação da parte lógica do cancelamento de pedido | [#91](https://github.com/ES2-UFPI/Grupo6/issues/91) | 5 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Categorias Populares | Implementação da parte lógica das categorias populares | [#92](https://github.com/ES2-UFPI/Grupo6/issues/92) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
-| Anúncios Populares | Implementação da parte de visualização dos anúncios promocionais | [#93](https://github.com/ES2-UFPI/Grupo6/issues/93) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
-| Anúncios Populares | Implementação da parte lógica dos anúncios promocionais | [#94](https://github.com/ES2-UFPI/Grupo6/issues/94) | 6 | [Helder](https://github.com/heldersrvio) | <ul><li>- [ ] Não </li></ul> |
-| Cadastro de Usuário e Login | Implementação da camada de visualização do login e cadastro | [#95](https://github.com/ES2-UFPI/Grupo6/issues/95) | 6 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
+| Categorias Populares | Implementação da parte lógica das categorias populares | [#92](https://github.com/ES2-UFPI/Grupo6/issues/92) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [X] Sim </li></ul> |
+| Anúncios Populares | Implementação da parte de visualização dos anúncios promocionais | [#93](https://github.com/ES2-UFPI/Grupo6/issues/93) | 4 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
+| Anúncios Populares | Implementação da parte lógica dos anúncios promocionais | [#94](https://github.com/ES2-UFPI/Grupo6/issues/94) | 6 | [Helder](https://github.com/heldersrvio) | <ul><li>- [X] Sim </li></ul> |
+| Cadastro de Usuário e Login | Implementação da camada de visualização do login e cadastro | [#95](https://github.com/ES2-UFPI/Grupo6/issues/95) | 6 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [X] Sim </li></ul> |
 | Cadastro de Usuário e Login | Implementação da camada lógica do login e cadastro | [#96](https://github.com/ES2-UFPI/Grupo6/issues/96) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
 
 
@@ -209,9 +209,9 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 
 | Membro | Desempenho | Avaliação |
 | ---- | ------ | ------ |
-| [Bruno Felipe](https://github.com/bruno743) | - | - |
-| [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | - | - |
-| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) | - | - |
+| [Bruno Felipe](https://github.com/bruno743) | Executou com êxito as atividades. | 1.0 |
+| [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | Executou com êxito as atividades. | 1.0 |
+| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) | Executou com êxito as atividades. | 1.0 |
 
 
 ## Sprint Review
@@ -227,6 +227,8 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 
 ### Implementado
 
+* Das issues propostas somente a camada lógica do cancelamento de um pedido e a autenticação para login e cadastro não foram implementadas. As demais foram implementadas com sucesso no protótipo.
+
 
 ## Testes
 
@@ -235,3 +237,18 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | [Bruno Felipe](https://github.com/bruno743) |  |  |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | |  |
 | [Uriel Pinheiro Mori](https://github.com/Mori-Uri) | [#107](https://github.com/ES2-UFPI/Grupo6/issues/107) | [bfca389d3c11eebf1c42c6242835a3338c5d3034](https://github.com/ES2-UFPI/Grupo6/commit/bfca389d3c11eebf1c42c6242835a3338c5d3034)|
+
+## Sprint Retrospective
+
+### Problemas
+
+* Ter realizado os testes depois que as funcionalidades foram implementadas.
+* Realizar o login direto pelo banco de dados.
+* Dificuldades de adaptar a parte de visual do site para várias telas de resoluções diferentes.
+
+
+### Ações
+
+* Realizar os testes antes de implementar as funcionalidades.
+* Utilizar os mecanismos de autenticação do Firebase.
+* Utilizar os simuladores de visualização em dispositivos móveis durante o desenvolvimento.

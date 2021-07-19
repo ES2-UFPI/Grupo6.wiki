@@ -204,6 +204,30 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | Cadastro de Usuário e Login | Implementação da camada de visualização do login e cadastro | [#95](https://github.com/ES2-UFPI/Grupo6/issues/95) | 6 | [Uriel](https://github.com/Mori-Uri) | <ul><li>- [ ] Não </li></ul> |
 | Cadastro de Usuário e Login | Implementação da camada lógica do login e cadastro | [#96](https://github.com/ES2-UFPI/Grupo6/issues/96) | 4 | [Bruno](https://github.com/bruno743) | <ul><li>- [ ] Não </li></ul> |
 
+
+## Avaliação do Desempenho
+
+| Membro | Desempenho | Avaliação |
+| ---- | ------ | ------ |
+| [Bruno Felipe](https://github.com/bruno743) | - | - |
+| [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | - | - |
+| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) | - | - |
+
+
+## Sprint Review
+
+### Planejado
+
+* Finalizar a implantação do sistema de notificações do site.
+* Campo de dúvidas: Implementar o campo onde as dúvidas serão realizadas e seus sistema lógico.
+* Cancelamento de Pedidos: Realizar a implantação dos botões de cancelamento e de mesnagem e seu funcionamento lógico.
+* Categorias Populares: Implementação da parte lógica das categorias mais populares do site.
+* Anúncios Populares: A implementação do local e como esses anúncios são apresentados no site e seu funcionamento lógico a partir do comportamento de cada usuário.
+* Cadastro de Usuário e Login: Criação das páginas de realização de cadastro e login, realizar a integração com o sistema de autenticação e sua implementação lógica.
+
+### Implementado
+
+
 ## Testes
 
 | Membro | Issue | Commit |

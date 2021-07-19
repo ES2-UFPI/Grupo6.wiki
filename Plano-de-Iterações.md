@@ -234,4 +234,4 @@ Somente a parte de notificação não foi implementada completamente nesta sprin
 | ---- | ------ | ------ |
 | [Bruno Felipe](https://github.com/bruno743) |  |  |
 | [Helder de Melo Sérvio Filho](https://github.com/heldersrvio) | |  |
-| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) |  |  |
+| [Uriel Pinheiro Mori](https://github.com/Mori-Uri) | [#107](https://github.com/ES2-UFPI/Grupo6/issues/107) | [bfca389d3c11eebf1c42c6242835a3338c5d3034](https://github.com/ES2-UFPI/Grupo6/commit/bfca389d3c11eebf1c42c6242835a3338c5d3034)|
